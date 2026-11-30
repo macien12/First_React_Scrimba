@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s06idb7",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~06la",
+  "name": "Scrim-s06ieod",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~04fc",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -8,8 +8,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.0.0-rc-df783f9ea1-20240708",
-    "react-dom": "^19.0.0-rc-df783f9ea1-20240708",
+    "react": "19.0.0-rc-8b08e99e-20240713",
+    "react-dom": "19.0.0-rc-8b08e99e-20240713",
     "vite": "latest"
   },
   "devDependencies": {
